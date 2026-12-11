@@ -1,0 +1,17 @@
+body{
+    background-color: #8A3324;
+}
+.open-btn{
+    border: 2px solid #8A3324;
+background: #EDC9AF;
+   color: #8A3324;
+   border-radius: 10px ;
+   
+
+
+}
+.open-btn:hover{
+border: 2px solid #EDC9AF;
+background: #8A3324;
+color: #EDC9AF;
+}
